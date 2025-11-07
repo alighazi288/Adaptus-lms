@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptus - Sign In / Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Brand Logo -->
+    <div class="brand-logo">
+        <h1>Adaptus</h1>
+    </div>
+    
+    <!-- 3D Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+        <div class="shape shape-6"></div>
+    </div>
+    
+    <div class="container">
+        <div class="card-wrapper" id="cardWrapper">
+            <!-- Sign In Side -->
+            <div class="card signin-card" id="signinCard">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-content">
+                            <h2>Welcome Back</h2>
+                            <p>Sign in to your account</p>
+                            <form id="signinForm" class="auth-form">
+                                <div class="input-group">
+                                    <input type="email" id="signinEmail" placeholder="Email" required>
+                                    <span class="input-icon">✉</span>
+                                </div>
+                                <div class="input-group">
+                                    <input type="password" id="signinPassword" placeholder="Password" required>
+                                    <span class="input-icon">🔒</span>
+                                </div>
+                                <div class="form-options">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="rememberMe">
+                                        <span>Remember me</span>
+                                    </label>
+                                    <a href="#" class="forgot-link">Forgot password?</a>
+                                </div>
+                                <button type="submit" class="btn-primary">Sign In</button>
+                                <p class="switch-text">
+                                    Don't have an account? 
+                                    <a href="#" id="switchToSignup" class="switch-link">Sign Up</a>
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sign Up Side -->
+            <div class="card signup-card" id="signupCard">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-content">
+                            <h2>Create Account</h2>
+                            <p>Sign up to get started</p>
+                            <form id="signupForm" class="auth-form">
+                                <div class="input-group">
+                                    <input type="text" id="signupName" placeholder="Full Name" required>
+                                    <span class="input-icon">👤</span>
+                                </div>
+                                <div class="input-group">
+                                    <input type="email" id="signupEmail" placeholder="Email" required>
+                                    <span class="input-icon">✉</span>
+                                </div>
+                                <div class="input-group">
+                                    <input type="password" id="signupPassword" placeholder="Password" required>
+                                    <span class="input-icon">🔒</span>
+                                </div>
+                                <div class="input-group">
+                                    <input type="password" id="signupConfirmPassword" placeholder="Confirm Password" required>
+                                    <span class="input-icon">🔒</span>
+                                </div>
+                                <button type="submit" class="btn-primary">Sign Up</button>
+                                <p class="switch-text">
+                                    Already have an account? 
+                                    <a href="#" id="switchToSignin" class="switch-link">Sign In</a>
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success/Error Messages -->
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

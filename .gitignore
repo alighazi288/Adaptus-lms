@@ -1,0 +1,15 @@
+# Python venv folder
+venv/
+
+# Python cache
+__pycache__/
+
+# API keys
+.env
+
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
